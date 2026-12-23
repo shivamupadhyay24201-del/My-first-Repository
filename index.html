@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7ec">
+  <title>Hello, 2027! — A Little Surprise</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section id="welcome" class="panel welcome">
+      <div class="sparkle">✦ ✧ ✦</div>
+      <p class="eyebrow">A NEW YEAR SURPRISE</p>
+      <h1>Hello, <span>2027!</span></h1>
+      <p class="intro">A little surprise is waiting for you.<br>Enter your secret password to unlock your own world.</p>
+      <form id="unlock-form">
+        <label class="sr-only" for="password">Secret password</label>
+        <input id="password" type="password" autocomplete="current-password" placeholder="Enter your secret password" required>
+        <button id="unlock-button" type="submit">Unlock my surprise <span>↗</span></button>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="tiny">Five secret doors · One unforgettable new year</p>
+    </section>
+
+    <section id="gallery" class="panel gallery hidden">
+      <button id="back-button" class="back" type="button">← Back</button>
+      <p class="eyebrow">YOUR SECRET WORLD</p>
+      <h2 id="gallery-title">Welcome!</h2>
+      <p id="gallery-message" class="intro">A little collection of memories for you.</p>
+      <div id="photo-grid" class="photo-grid"></div>
+      <p class="footer-note">Wishing you a beautiful 2027 ✨</p>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
